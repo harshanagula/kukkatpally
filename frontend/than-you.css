@@ -1,0 +1,177 @@
+/* =========================================================
+   THANK YOU PAGE
+   ========================================================= */
+body.thankyou-page {
+  background: linear-gradient(160deg, var(--primary-dark) 0%, var(--primary) 55%, #0a2f24 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+#particleCanvas {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.thankyou {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.thankyou__card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: var(--radius-lg);
+  padding: clamp(2.4rem, 5vw, 4rem);
+  max-width: 560px;
+  width: 100%;
+  text-align: center;
+  box-shadow: var(--shadow-deep);
+  animation: cardIn 0.7s var(--ease) both;
+}
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.thankyou__brand {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1.1;
+  margin-bottom: 2rem;
+}
+.thankyou__brand .brand-mark {
+  color: var(--primary);
+}
+.thankyou__brand .brand-sub {
+  color: var(--accent);
+}
+
+.thankyou__check {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 1.8rem;
+}
+.check-svg {
+  width: 100%;
+  height: 100%;
+}
+.check-svg__circle {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 4;
+  stroke-dasharray: 340;
+  stroke-dashoffset: 340;
+  animation: drawCircle 0.7s var(--ease) forwards;
+}
+.check-svg__tick {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 70;
+  stroke-dashoffset: 70;
+  animation: drawTick 0.5s var(--ease) forwards 0.6s;
+}
+@keyframes drawCircle {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes drawTick {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.thankyou__card h1 {
+  font-size: clamp(2.2rem, 5vw, 3rem);
+  margin-top: 0.2rem;
+}
+.thankyou__card h1 span {
+  color: var(--accent);
+}
+
+.thankyou__desc {
+  color: var(--text-soft);
+  line-height: 1.8;
+  max-width: 420px;
+  margin: 1.3rem auto 0;
+}
+
+.thankyou__meta {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid rgba(14, 59, 46, 0.1);
+}
+.thankyou__meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+  color: var(--text);
+}
+.thankyou__meta-item i {
+  color: var(--accent);
+}
+
+.thankyou__actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 2.2rem;
+}
+.btn-outline-dark-gold {
+  border: 1px solid var(--accent);
+  color: var(--primary);
+  background: transparent;
+}
+.btn-outline-dark-gold:hover {
+  background: rgba(201, 162, 39, 0.1);
+  transform: translateY(-3px);
+}
+
+.thankyou__redirect {
+  margin-top: 2rem;
+  font-size: 0.78rem;
+  color: #9aa39d;
+}
+.thankyou__redirect span {
+  color: var(--primary);
+  font-weight: 600;
+}
+.thankyou__redirect button {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 480px) {
+  .thankyou__actions {
+    flex-direction: column;
+  }
+  .thankyou__actions .btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You | Candeur Kukatpally</title>
+    <meta
+      name="description"
+      content="Thank you for registering your interest in Candeur Kukatpally. Our team will be in touch shortly."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="than-you.css" />
+  </head>
+  <body class="thankyou-page">
+    <canvas id="particleCanvas"></canvas>
+
+    <main class="thankyou">
+      <div class="thankyou__card">
+        <a href="index.html" class="thankyou__brand">
+          <span class="brand-mark">CANDEUR</span>
+          <span class="brand-sub">KUKATPALLY</span>
+        </a>
+
+        <div class="thankyou__check" id="thankyouCheck">
+          <svg viewBox="0 0 120 120" class="check-svg">
+            <circle class="check-svg__circle" cx="60" cy="60" r="54" />
+            <path class="check-svg__tick" d="M35 62 L52 79 L86 42" />
+          </svg>
+        </div>
+
+        <p class="eyebrow">Registration Received</p>
+        <h1>
+          Thank You
+          <span>.</span>
+        </h1>
+        <p class="thankyou__desc">
+          Your details have been received. A member of our team will reach out to you shortly to
+          walk you through Candeur Kukatpally.
+        </p>
+
+        <div class="thankyou__meta">
+          <div class="thankyou__meta-item">
+            <i class="fa-solid fa-phone"></i>
+            <span class="copy-pending">Phone Pending</span>
+          </div>
+          <div class="thankyou__meta-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span class="copy-pending">Email Pending</span>
+          </div>
+        </div>
+
+        <div class="thankyou__actions">
+          <a href="index.html" class="btn btn-gold">Back to Home</a>
+          <a href="#" class="btn btn-outline-dark-gold" data-brochure-link>
+            <i class="fa-solid fa-download"></i>
+            Download Brochure
+          </a>
+        </div>
+
+        <p class="thankyou__redirect">
+          Redirecting to homepage in
+          <span id="countdown">10</span>
+          s —
+          <button type="button" id="cancelRedirect">stay on this page</button>
+        </p>
+      </div>
+    </main>
+
+    <script src="thank-you.js"></script>
+  </body>
+</html>
